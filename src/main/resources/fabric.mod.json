@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "mechanics",
+	"version": "${version}",
+	"name": "Mechanics",
+	"description": "This mod is about building complex stuff",
+	"authors": [
+		"Gudu0"
+	],
+	"contact": {
+		"homepage": "https://github.com/Gudu0",
+		"sources": "https://github.com/Gudu0/mechanics"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mechanics/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.gudu0.Mechanics"
+		],
+		"client": [
+			"com.gudu0.client.MechanicsClient"
+		]
+	},
+	"mixins": [
+		"mechanics.mixins.json",
+		{
+			"config": "mechanics.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.2",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
