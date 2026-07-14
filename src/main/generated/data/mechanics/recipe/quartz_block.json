@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "s": {
+      "item": "minecraft:sand"
+    }
+  },
+  "pattern": [
+    "sss",
+    "sos",
+    "sss"
+  ],
+  "result": {
+    "count": 12,
+    "id": "minecraft:quartz_block"
+  }
+}

@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"com.gudu0.client.MechanicsClient"
+		],
+		"fabric-datagen": [
+			"com.gudu0.client.datagen.MechanicsDatagen"
 		]
 	},
 	"mixins": [
@@ -31,7 +34,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
-		"minecraft": "~1.21.2",
+		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*"
 	}

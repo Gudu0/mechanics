@@ -1,0 +1,9 @@
+{
+  "item.mechanics.lawn_mower": "Lawn Mower",
+  "item.mechanics.lightning_stick": "Lightning Stick",
+  "item.mechanics.suspicious_substance": "Suspicious Substance",
+  "mechanics.item.tooltip.lawn_mower": "Mow your grass with this machine!",
+  "mechanics.item.tooltip.lightning_stick": "This is an extremely powerful weapon that can summon lighting bolts.",
+  "mechanics.item.tooltip.suspicious_substance": "Weird Substance",
+  "mechanics.item_group": "Mechanics"
+}

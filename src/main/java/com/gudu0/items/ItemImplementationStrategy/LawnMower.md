@@ -1,0 +1,8 @@
+- LawnMower item will be the 'spawn egg' that spawns a lawn mower entity. 
+- lawn mower entity will be 1x1
+- right click on entity to open configuration panel
+  - vertical slider for mow height (dirt, grass, tall grass)
+  - pickup button (delete the entity, but save the settings into new 'spawn egg')
+  - small inventory for block drops 
+  - toggle for flower destruction
+  - *not sure about other things yet.*

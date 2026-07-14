@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:wheat"
+    },
+    "b": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "c": {
+      "item": "minecraft:dried_kelp"
+    },
+    "d": {
+      "item": "minecraft:blaze_powder"
+    },
+    "e": {
+      "item": "minecraft:gunpowder"
+    },
+    "f": {
+      "item": "minecraft:dragon_breath"
+    },
+    "g": {
+      "item": "minecraft:string"
+    },
+    "h": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "i": {
+      "item": "minecraft:rabbit_hide"
+    }
+  },
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "result": {
+    "count": 64,
+    "id": "mechanics:suspicious_substance"
+  }
+}
