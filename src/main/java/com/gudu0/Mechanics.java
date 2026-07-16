@@ -25,6 +25,7 @@ public class Mechanics implements ModInitializer {
 
 		ModItems.initialize();
 		ModEntities.register();
+		ModScreenHandlers.register();
 	}
 
 	public static Identifier id(String path) {
